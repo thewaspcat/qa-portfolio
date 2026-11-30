@@ -48,7 +48,7 @@ Defined testable requirements, acceptance criteria and coverage for the selected
 </details>  
 
 #### 2. Test design: 
-Created structured test specifications and test cases, including preconditions, test data, execution steps, expected results and automation readiness.
+Created structured test specifications and test cases, including preconditions, test data, execution steps, expected results and automation readiness assessment.
 
 <details>
   <summary>Deliverables</summary>
