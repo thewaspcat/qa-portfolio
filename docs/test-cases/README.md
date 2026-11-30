@@ -4,7 +4,7 @@
 
 This directory contains reusable test case specifications for the Automation Exercise website and account API.
 
-The specifications define what to verify and the expected behavior. Execution outcomes are recorded separately.
+The specifications define the verification scope and expected behavior. Execution outcomes are recorded separately.
 
 ## 2. Directory Contents
 
