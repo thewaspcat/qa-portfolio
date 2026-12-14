@@ -3,7 +3,7 @@
 
 This matrix is the single source of truth for relationships between requirements, manual test cases, automated tests, page objects, test data, execution records, and defects.
 
-Requirement statements, acceptance criteria, and sources are defined in [Requirements](requirements.md).
+Requirement statements, acceptance criteria, and sources are defined in [Test Basis](requirements.md).
 
 An em dash means no linked artifact is recorded.  
 N/A means a page object does not apply to the API case.

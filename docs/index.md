@@ -127,7 +127,7 @@ Execution records document actual results, statuses, execution context, and supp
 Each defect report documents the finding and links to its originating test case, execution record, and evidence.
 
 <details>
-<summary>Delieverables</summary>
+<summary>Deliverables</summary>
 <ul>
   <li><a href="defects/BR_TC_UI_HOME_001.html">BR_TC_UI_HOME_001 — Featured Items heading</a></li>
   <li><a href="defects/BR_TC_API_CRUD_001_Content_Type.html">BR_TC_API_CRUD_001 — JSON response media type</a></li>
